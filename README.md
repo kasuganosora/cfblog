@@ -354,4 +354,4 @@ No frontend build step required. Just edit and deploy.
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
